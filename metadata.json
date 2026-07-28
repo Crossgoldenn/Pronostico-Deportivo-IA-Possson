@@ -1,0 +1,8 @@
+{
+  "name": "__Pronóstico Deportivo",
+  "description": "Aplicación web de pronóstico deportivo con modelos estadísticos ELO + Poisson y asistente Gemini AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
